@@ -22,11 +22,11 @@ For the recovery exercise, I appended a temporary test line to `main.py`, verifi
 
 For the feature-branch exercise, I updated the login-feature output on `feature-login-antaran`, committed it, and merged that branch into `main` with a merge commit. The resulting history contains the feature commit `2656ccd` and merge commit `c0b9158`.
 
-I created the GitHub repository as **public**, pulled its GitHub-created `README.md` into the existing local history, and pushed both `main` and `feature-login-antaran`. GitHub confirmed the published branch heads as:
+I created the GitHub repository as **public**, pulled its GitHub-created `README.md` into the existing local history, and pushed both `main` and `feature-login-antaran`. The first push, before adding this report, produced these confirmed remote branch heads; `main` was subsequently advanced by the report commits:
 
 ```text
 2656ccde5284a778aa7fdab5336543a893f2f652  refs/heads/feature-login-antaran
-47830012a4715b5a8017a3fd88668482c5258c77  refs/heads/main
+3650ad35c62894475ae126fcd4a9862c0ca5bd33  refs/heads/main
 ```
 
 ## Report-question limitation
