@@ -1,5 +1,5 @@
 print("Lab 1: Version Control")
-print("Author: WEN_DEL ANTARAN")
+print("Author: Wendel Antaran")
 print("Student ID: TUPM-26-8401")
 print("Class Section: 1-B")
 print("Login Feature Enabled")
